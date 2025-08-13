@@ -8,7 +8,6 @@
 [![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-F2C811?logo=power-bi)](https://powerbi.microsoft.com/)  
 [![Made with Excel](https://img.shields.io/badge/Made%20With-Excel-217346?logo=microsoft-excel)](https://www.microsoft.com/en-in/microsoft-365/excel)  
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github)](https://github.com/)  
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)  
 
 ---
 
@@ -74,5 +73,4 @@ The objective of this dashboard is to:
 
 ---
 
-## 📜 License
-This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
+
